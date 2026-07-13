@@ -1,0 +1,6 @@
+{
+  "name": "Elite Drive",
+  "description": "Smart transit navigation, fare estimation, nearby stations, and AI travel assistance in Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
